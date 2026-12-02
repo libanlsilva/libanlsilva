@@ -1,6 +1,6 @@
 {
   "start": "2025-11-30",
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "counts": [
     2,
     2,
@@ -368,10 +368,11 @@
     0,
     0,
     0,
+    0,
     0
   ],
   "total": 976,
-  "capturedAt": "2026-12-01",
+  "capturedAt": "2026-12-02",
   "source": "https://github.com/libanlsilva",
   "mode": "snapshot"
 }
