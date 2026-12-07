@@ -1,14 +1,7 @@
 {
-  "start": "2025-11-30",
-  "end": "2026-12-05",
+  "start": "2025-12-07",
+  "end": "2026-12-07",
   "counts": [
-    2,
-    2,
-    1,
-    0,
-    0,
-    5,
-    0,
     0,
     20,
     12,
@@ -372,10 +365,12 @@
     0,
     0,
     0,
+    0,
+    0,
     0
   ],
-  "total": 976,
-  "capturedAt": "2026-12-05",
+  "total": 966,
+  "capturedAt": "2026-12-07",
   "source": "https://github.com/libanlsilva",
   "mode": "snapshot"
 }
